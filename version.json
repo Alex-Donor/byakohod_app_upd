@@ -1,8 +1,8 @@
 {
-  "version_code": 20301,
-  "version_name": "2.3.1",
-  "download_url": "https://github.com/Alex-Donor/byakohod_app_upd/releases/download/2.3.1/ByakoHod-v2.3.1.apk",
-  "changelog": "   1.Добавлен чат.\n2. Реализована возможность, отмечать в чате заброс с отметкой КВ. \n3. Реализована возможность стать ответственным за чужой заброс.\n4. В чате добавлены реакции на сообщения. ",
+  "version_code": 20302,
+  "version_name": "2.3.2",
+  "download_url": "https://github.com/Alex-Donor/byakohod_app_upd/releases/download/2.3.2/ByakoHod-v2.3.2.apk",
+  "changelog": "   1. Добавлена последняя версия карты.\n2. Обновлены ребра (штреки) для точного построения маршрутов, нанесены новые штреки.\n3. Удалены критические ошибки.\n4 Оптимизирован код.\n5. За счет оптимизации кода и файлов уменьшен итоговый 'вес' самого приложения дор 22,5 Мб.",
   "min_android_version": 24,
-  "release_date": "2026-11-13"
+  "release_date": "2026-12-02"
 }
